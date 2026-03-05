@@ -1,0 +1,2 @@
+"""Spotify Mood Analyzer package."""
+
